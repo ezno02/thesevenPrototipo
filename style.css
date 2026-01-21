@@ -1,0 +1,120 @@
+:root {
+    --body: #06121e;
+
+    --text1: #d0d0f0eb;
+
+    --text2: #a0a0c1d9;
+
+    .light__theme {
+        --body: #000;
+
+        --text1: #000;
+
+        --text2: #000;
+    }
+}
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: var(--body);
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text1);
+}
+
+header {
+    position: fixed;
+    z-index: 10;
+    top: 0;
+    width: 100vw;
+    min-height: 10vh;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 2%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.5), transparent);
+}
+
+header .icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header .icon img {
+    width: 60px;
+    height: 60px;
+}
+
+header .links {
+    width: 50%;
+    padding: 0 3%;
+    display: flex;
+    align-items: center;
+}
+
+header .links nav {
+    display: flex;
+    gap: 12px;
+
+}
+
+header .links nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.5rem;
+    transition: all 200ms 30ms ease-in-out;
+}
+
+header .links nav a:hover {
+    scale: 1.04;
+}
+
+main #hero {
+    height: 100vh;
+    overflow-y: hidden;
+    position: relative;
+}
+
+main #hero .video-play,
+main #hero .video-play video {
+    width: 100%;
+    height: 100%;
+}
+
+main #hero .video-play video {
+    object-position: center;
+    object-fit: cover;
+}
+
+main #hero .box {
+    position: absolute;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(rgba(0,0,0,0) 0%, rgba(0,0,0,0) 60%, rgba(6, 18, 30, 1) 100%);
+}
+
+main #hero .box .content {
+    width: 35%;
+    min-width: 300px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient( to right, rgba(0,0,0,1), transparent);
+}
+
+main #hero .box .content h1 {
+    color: #f0f0f0;
+    font-size: 4rem;
+}
+
+main #hero .box .content h1 .title-orange-color {
+    color: #b74800;
+}
